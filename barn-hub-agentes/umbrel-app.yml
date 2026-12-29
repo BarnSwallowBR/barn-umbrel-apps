@@ -2,7 +2,7 @@ manifestVersion: 1
 id: barn-hub-agentes
 category: developer
 name: Hub de Agentes
-version: "1.1.0"
+version: "1.2.0"
 tagline: Agentes, skills e documentos da Barn Swallow para qualquer IA
 icon: https://raw.githubusercontent.com/BarnSwallowBR/barn-umbrel-apps/main/barn-hub-agentes/icon.svg
 description: >-
@@ -24,6 +24,8 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  A IA agora cria e ajusta skills pelo MCP (criar_skill, editar_skill e
-  gravar_arquivo_skill), como já fazia com agentes.
+  Novo visual HUD do painel, com brilho e microinterações. Cards de agentes
+  compactos que abrem um resumo com botão "Ver completo". Conexões ficam
+  ocultas por padrão e histórico, skills, documentos e editor ficaram mais
+  compactos.
 dependencies: []
