@@ -2,7 +2,7 @@ manifestVersion: 1
 id: barn-hub-agentes
 category: developer
 name: Hub de Agentes
-version: "1.2.0"
+version: "1.2.1"
 tagline: Agentes, skills e documentos da Barn Swallow para qualquer IA
 icon: https://raw.githubusercontent.com/BarnSwallowBR/barn-umbrel-apps/main/barn-hub-agentes/icon.svg
 description: >-
@@ -27,5 +27,6 @@ releaseNotes: >-
   Novo visual HUD do painel, com brilho e microinterações. Cards de agentes
   compactos que abrem um resumo com botão "Ver completo". Conexões ficam
   ocultas por padrão e histórico, skills, documentos e editor ficaram mais
-  compactos.
+  compactos. Cores semânticas por categoria e avatares padronizados em
+  bolinha com iniciais.
 dependencies: []
